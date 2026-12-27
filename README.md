@@ -63,7 +63,7 @@ For certified energy auditors (RGE qualified) specialized in single-family homes
 - **OPENGEX** — Official DPE database for existing buildings
 - **Simul'Aid€s** — Official simulator for renovation aids
 - **Audit énergétique réglementaire** — Mandatory tool for Class F/G properties
-
+- **[energie-batiment-fr](https://github.com/joseph262626/energie-batiment-fr)** — Python library and MCP server for French building regulations: décret tertiaire, décret BACS, CEE déstratification (BAT-TH-142), DPE location, échéances réglementaires (MIT)
 ## Financial Aid
 
 | Aid | Amount | Eligibility |
